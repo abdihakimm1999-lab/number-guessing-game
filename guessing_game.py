@@ -12,3 +12,4 @@ while guess != secret_number:
         print("try to go up")
     else:
         print("try to go down!")
+        
