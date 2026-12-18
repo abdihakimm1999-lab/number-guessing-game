@@ -1,14 +1,17 @@
-# Number Guessing Game 🎲
+# Number Guessing Game
 
-A simple Python game where the computer chooses a random number between 1 and 100,
-and the player tries to guess it.
+A command-line Python game where the computer selects a random integer from 1 to 100.
+The player receives higher/lower hints until the number is found.
 
-## How to Run
+## Run
 
 ```bash
 python3 guessing_game.py
-Features
-Random number generation
-User input and validation
-Loop until correct guess
-# numberguessinggame
+```
+
+## Features
+
+- Random number generation
+- Whole-number input validation
+- Range validation from 1 through 100
+- Attempt count
